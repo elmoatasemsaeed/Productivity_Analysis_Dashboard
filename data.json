@@ -52185,6 +52185,27 @@
     "BugType": ""
   },
   {
+    "ID": 213710,
+    "Work Item Type": "Support log",
+    "State": "New",
+    "Title": "Tahra lab >> Publish New CRs on local server (#54946)",
+    "Assigned To": "Mohamed Fawzy",
+    "Activity": "",
+    "Original Estimation": 0,
+    "TimeSheet_DevActualTime": 0,
+    "TimeSheet_TestingActualTime": 0,
+    "Activated Date": "",
+    "Business Area": "Front and Financial",
+    "Iteration Path": "LDM\\Front Team\\2026\\Front-December 13-2",
+    "CustomResolvedDate": "",
+    "Tested Date": "",
+    "Assigned To Tester": "",
+    "Resolved Date": "",
+    "Severity": "3 - Medium",
+    "GenericBug": "No",
+    "BugType": ""
+  },
+  {
     "ID": 203084,
     "Work Item Type": "Task",
     "State": "Closed",
